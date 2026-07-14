@@ -1,0 +1,11 @@
+# Build artifacts
+build_pdf/_tmp/
+build_pdf/*.mmd
+build_pdf/*.svg
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
